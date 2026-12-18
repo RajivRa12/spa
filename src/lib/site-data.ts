@@ -1,18 +1,8 @@
-import heroAsset from "@/assets/hero.jpg.asset.json";
-import heroVideoAsset from "@/assets/hero-loop.mp4.asset.json";
-import aboutAsset from "@/assets/about.jpg.asset.json";
-import reflexologyAsset from "@/assets/reflexology.jpg.asset.json";
-import backTherapyAsset from "@/assets/back-therapy.jpg.asset.json";
-import stretchAsset from "@/assets/stretch.jpg.asset.json";
-import headTherapyAsset from "@/assets/head-therapy.jpg.asset.json";
-import fullBodyAsset from "@/assets/full-body.jpg.asset.json";
-import interiorAsset from "@/assets/interior.jpg.asset.json";
-
 export const media = {
-  hero: heroAsset.url,
-  heroVideo: heroVideoAsset.url,
-  about: aboutAsset.url,
-  interior: interiorAsset.url,
+  hero: "/media/hero.jpg",
+  heroVideo: "/media/hero-loop.mp4",
+  about: "/media/about.jpg",
+  interior: "/media/interior.jpg",
 };
 
 export const navigation = [
@@ -33,7 +23,7 @@ export const treatments = [
     price: "$60",
     description:
       "A focused foot ritual with thoughtful pressure techniques to help you slow down and unwind.",
-    image: reflexologyAsset.url,
+    image: "/media/reflexology.jpg",
     alt: "A professional foot reflexology session in a warm spa setting",
   },
   {
@@ -43,7 +33,7 @@ export const treatments = [
     price: "$75",
     description:
       "A balanced combination session that pairs foot therapy with attention to the back and shoulders.",
-    image: backTherapyAsset.url,
+    image: "/media/back-therapy.jpg",
     alt: "A professional shoulder therapy session in a calm treatment room",
   },
   {
@@ -53,7 +43,7 @@ export const treatments = [
     price: "$65",
     description:
       "Gentle assisted stretches complement a relaxing foot session for a renewed sense of ease.",
-    image: stretchAsset.url,
+    image: "/media/stretch.jpg",
     alt: "A gentle assisted leg and foot stretch therapy session",
   },
   {
@@ -63,7 +53,7 @@ export const treatments = [
     price: "$85",
     description:
       "A personalised upper-body session with your choice of head or hand therapy to complete the experience.",
-    image: headTherapyAsset.url,
+    image: "/media/head-therapy.jpg",
     alt: "A relaxing professional head and shoulder massage",
   },
   {
@@ -73,7 +63,7 @@ export const treatments = [
     price: "$110",
     description:
       "Our most spacious experience, allowing time for full-body relaxation at an unhurried pace.",
-    image: fullBodyAsset.url,
+    image: "/media/full-body.jpg",
     alt: "An elegant private spa treatment suite prepared with cream linens",
   },
 ];
